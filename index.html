@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cyber Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CYBER SHOOTER</h1>
+    <p>Destroy the enemies before they reach the bottom!</p>
+
+    <!-- Score, lives, level, combo and high score -->
+    <div class="info-bar">
+        <div>Score: <span id="score">0</span></div>
+        <div>Lives: <span id="lives">3</span></div>
+        <div>Level: <span id="level">1</span></div>
+        <div>Combo: x<span id="combo">1</span></div>
+        <div>High Score: <span id="highScore">0</span></div>
+    </div>
+
+    <!-- Shows which power-ups are active right now -->
+    <div id="powerText">Power-ups: none</div>
+
+    <!-- The game is drawn on this canvas -->
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <div id="message">Press START GAME to play</div>
+
+    <button id="startBtn">START GAME</button>
+    <button id="pauseBtn">PAUSE</button>
+    <button id="soundBtn">SOUND: ON</button>
+
+    <!-- Buttons for mobile players -->
+    <div class="controls">
+        <button id="leftBtn">LEFT</button>
+        <button id="fireBtn">FIRE</button>
+        <button id="rightBtn">RIGHT</button>
+    </div>
+
+    <p>Keyboard: A / D or Arrow keys to move, SPACE to shoot, P to pause, ENTER to start.</p>
+    <p>Mouse / touch: move over the screen to steer, click or hold to shoot.</p>
+
+    <!-- Small guide for the power-ups -->
+    <div class="legend">
+        <span><b class="dot rapid"></b> R = Rapid fire</span>
+        <span><b class="dot shield"></b> S = Shield</span>
+        <span><b class="dot triple"></b> T = Triple shot</span>
+        <span><b class="dot life"></b> + = Extra life</span>
+    </div>
+
+    <footer>Cyber Shooter - Made during OJT using HTML, CSS and JavaScript</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
